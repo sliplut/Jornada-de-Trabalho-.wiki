@@ -1,9 +1,15 @@
 Estudante
+
 Estagiário
+
 Secretário
+
 Vendedor
+
 Técnico
+
 Doutor
+
 Dono
 
 Pra toda carreira, existe um caminho. Mas e se eu te falar que tem muitas carreiras que não é possível misturar. E se Eu te falar que tem muitas carreiras que você não vai conseguir administrar só com o seu colega te explicando. É preciso sentimento. Mergulhar nos estudos.
