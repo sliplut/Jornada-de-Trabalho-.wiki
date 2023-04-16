@@ -1,0 +1,1 @@
+Poucas vezes eu fui o aluno mais inteligente da escola. Mas com certeza a escola fez uma grande diferença na minha vida. Ser um bom aluno e fazer o básico pode fazer uma grande diferença na vida de qualquer um, tanto pra quem é das artes, da saúde ou de escritório.
