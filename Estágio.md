@@ -1,5 +1,5 @@
 Eu aprendi tanto no estágio.
-Eu também tive um chefe muito bom. No começo sempre estava comigo, e quando eu errava, ele repetia é pedia pra eu fazer igual até eu aprender. Mas também eu ficava muito atento ao que ele fazia. 
+Eu também tive um chefe muito bom. No começo sempre estava comigo, e quando eu errava, ele repetia e pedia pra eu fazer igual até eu aprender. Mas também eu ficava muito atento ao que ele fazia. 
 
 Foi um momento que eu aprendi muito mais na igreja e no trabalho do que na própria escola. Mas eu deixava de respeitar a escola? Não! Mas confesso que não conseguia fazer todas as tarefas.
 
