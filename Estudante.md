@@ -2,4 +2,4 @@ Poucas vezes eu fui o aluno mais inteligente da escola. Mas com certeza a escola
 
 Na escola não. Mas na faculdade de psicologia e na igreja eu fui o melhor.
 
-Eu nunca aprendi tanto quanto no curso de psicologia e programação no IESB e no Ceub.
+Eu nunca aprendi tanto quanto no curso de psicologia e programação no IESB e no Ceub. E a base veio da escola e da bíblia.
