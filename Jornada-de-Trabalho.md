@@ -2,6 +2,10 @@ Estudante
 
 Estagiário
 
+Aprendiz
+
+Professor
+
 Secretário
 
 Vendedor
