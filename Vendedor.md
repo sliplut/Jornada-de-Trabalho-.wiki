@@ -1,5 +1,5 @@
 Eu sou vendedor desde Juvenil.
-Já vendi trufas, bolos com refrigerante, artefatos de crochê. Por último eu vendia planos de odontologia.
+Já vendi trufas, bolos com refrigerante, empadas, artefatos de crochê. Por último eu vendia planos de odontologia.
 
 O primeiro dia de vendedor você pode estar muito animado e conseguindo vender muito. Ou você pode estar sem jeito. Sim! Muita gente vai precisar decorar o texto, pra depois conseguir vender.
 
